@@ -30,6 +30,7 @@ import SubscriptionsPage from "./pages/Subscriptions"; // NOVO: Importando a pá
 import Tasks from "./pages/Tasks"; // NOVO: Importando a página de Tarefas
 import Registrations from "./pages/Registrations"; // NOVO: Importando a página de Cadastros
 import Financas from "./pages/Financas"; // NOVO: Importando a página de Finanças
+import RH from "./pages/RH"; // NOVO: Importando a página de RH
 import { cn } from "@/lib/utils"; // Importando cn para classes condicionais
 
 const queryClient = new QueryClient();
@@ -101,6 +102,7 @@ const AppRoutes = () => {
           <Route path="/tarefas" element={<ProtectedRoute><Tasks /></ProtectedRoute>} /> {/* NOVO: Rota para Tarefas */}
           <Route path="/cadastros" element={<ProtectedRoute><Registrations /></ProtectedRoute>} /> {/* NOVO: Rota para Cadastros */}
           <Route path="/financas" element={<ProtectedRoute><Financas /></ProtectedRoute>} /> {/* NOVO: Rota para Finanças */}
+          <Route path="/rh" element={<ProtectedRoute><RH /></ProtectedRoute>} /> {/* NOVO: Rota para RH */}
           
           {/* Rotas de Setup */}
           <Route path="/setup" element={<Setup />} />
