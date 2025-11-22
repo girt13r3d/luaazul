@@ -18,6 +18,7 @@ import {
   ListTodo, // NOVO: Importando ListTodo para Tarefas
   Users, // NOVO: Importando Users para Cadastros
   Wallet, // NOVO: Importando Wallet para Finanças
+  UserCog, // NOVO: Importando UserCog para RH
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
@@ -45,6 +46,7 @@ const navItems: NavItem[] = [
   { name: 'Tarefas', href: '/tarefas', icon: ListTodo, hideForAdmin: true }, // NOVO: Item de Tarefas
   { name: 'Cadastros', href: '/cadastros', icon: Users, hideForAdmin: true }, // NOVO: Item de Cadastros
   { name: 'Minhas Finanças', href: '/financas', icon: Wallet, hideForAdmin: true }, // NOVO: Item de Finanças
+  { name: 'RH', href: '/rh', icon: UserCog, hideForAdmin: true }, // NOVO: Item de RH
   { name: 'Relatórios', href: '/relatorios', icon: BarChart2 },
   { name: 'Minha Loja', href: '/minha-loja', icon: Store, hideForAdmin: true },
   { name: 'Lojas', href: '/lojas', icon: Store, roles: ['admin'] }, // Apenas admins veem
